@@ -15,3 +15,4 @@ The Project presents the implementation of matching engine to conduct ordering o
 
 <h2>Installation</h2>
 
+Via local environment nstall requirements.txt and run example.py.
