@@ -4,7 +4,7 @@ from collections import deque
 from six.moves import cStringIO as StringIO
 from decimal import Decimal
 
-from .ordertree import OrderTree
+from ordertree import OrderTree
 
 class OrderBook(object):
     def __init__(self, tick_size = 0.0001):
@@ -235,3 +235,5 @@ class OrderBook(object):
                     break
         tempfile.write("\n")
         return tempfile.getvalue()
+    
+print('worlss')

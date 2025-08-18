@@ -1,3 +1,6 @@
+import sys
+sys.path.append('../')
+
 from orderbook import OrderBook
 
 # Create an order book
